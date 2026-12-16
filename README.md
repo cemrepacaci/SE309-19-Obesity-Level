@@ -122,7 +122,7 @@ The official final notebook is `notebooks/project.ipynb`.
 
 The notebook in the repository root is an earlier development version.
 
-The final Word report will be added before submission.
+The final Word report is available in the repository root.
 
 ## Who did what
 
@@ -164,8 +164,9 @@ The models must not be used as clinical diagnostic or treatment tools.
 ## Reports and video
 
 - Final notebook: [notebooks/project.ipynb](notebooks/project.ipynb)
-- Final report: Word document (.docx), to be uploaded before submission.
-- Presentation video: YouTube Unlisted link to be added before submission.
+- Final report: [Word Report](SE309-19_Final_Project_Report_Updated.docx)
+- Presentation language: English.
+- Presentation video: Google Drive link to be added before submission.
 - Submission deadline: 25 December 2026, 23:59.
 
 ## References
